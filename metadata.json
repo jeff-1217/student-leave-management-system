@@ -1,0 +1,5 @@
+{
+  "name": "Student Leave Management System",
+  "description": "A web application for students to apply for leave and for admins to manage and track leave requests. It features role-based access, a dashboard with leave history for students, and an admin panel with statistics and request management tools.",
+  "requestFramePermissions": []
+}
